@@ -24,6 +24,5 @@ RUN pip install -r /app/requirements.txt
 COPY . /app
 
 EXPOSE 8765
-VOLUME ["/app/data"]
 
 CMD ["python", "/app/run.py"]
